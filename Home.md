@@ -1,1 +1,7 @@
-Welcome to the ifmo-2020-software-design wiki!
+# Meeting notes
+
+## 01.04.2020 (~3 hours)
+* Иван: настроил CI
+* Дима: написал класс модели
+* Артём: делал UI (главное меню)
+* Коля: ...
